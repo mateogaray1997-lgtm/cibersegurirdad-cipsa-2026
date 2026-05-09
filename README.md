@@ -22,5 +22,11 @@ My learning journey and notes from the CIPSA Cybersecurity course (2026).
 - La topología estrella es la más usada actualmente.
 - Estoya prendiendo como montar mi primera red LAN
 
+## Current Status
+- **Block 1** → In progress  
+- **Topic 5** → Networks Basics (in progress)
+
+**Next goal**: Finish Block 1 and start documenting more consistently.
+
 ## Next Topics
 - Continue with my learning and start preparing for Security+ SY0-701
